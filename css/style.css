@@ -1,0 +1,38 @@
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+}
+
+.counter-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 20px;
+    font-size: 10vw;
+    font-family: sans-serif;
+}
+
+.reset-container {
+    position: absolute;
+    top: 2vh;
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    width: 2vw;
+    height: 2vw;
+}
+
+.dark-theme {
+    background-color: #1a1a2e;
+
+    span {
+        color: white;
+    }
+}
